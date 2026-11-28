@@ -281,7 +281,7 @@
                     "open_issues": 59,
                     "owner": "DeepLabCut",
                     "repo": "DeepLabCut",
-                    "stars": 5840,
+                    "stars": 5844,
                     "topics": [
                       "animal-pose-estimation",
                       "behavior-analysis",
@@ -819,7 +819,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:52:08.957Z",
+    "last_updated": "2026-11-28T21:50:11.941Z",
     "original_repository_info": {
       "archived": false,
       "description": "A publicly-editable collection of open computational neuroscience resources",
