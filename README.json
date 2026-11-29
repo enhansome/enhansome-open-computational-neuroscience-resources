@@ -194,8 +194,8 @@
                         "id": 40307735,
                         "language": "Python",
                         "license": "GPL-2.0",
-                        "last_commit": "2026-11-14T16:40:58Z",
-                        "open_issues": 107,
+                        "last_commit": "2026-11-29T17:37:16Z",
+                        "open_issues": 106,
                         "owner": "flatironinstitute",
                         "repo": "CaImAn",
                         "stars": 741,
@@ -281,7 +281,7 @@
                     "open_issues": 59,
                     "owner": "DeepLabCut",
                     "repo": "DeepLabCut",
-                    "stars": 5844,
+                    "stars": 5848,
                     "topics": [
                       "animal-pose-estimation",
                       "behavior-analysis",
@@ -819,7 +819,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T21:50:11.941Z",
+    "last_updated": "2026-11-29T21:54:05.806Z",
     "original_repository_info": {
       "archived": false,
       "description": "A publicly-editable collection of open computational neuroscience resources",
